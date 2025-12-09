@@ -1,0 +1,17 @@
+body{
+    background-color: aquamarine;
+}
+table{
+    width: 1200px;
+}
+th{
+    text-align: left;
+}
+table, th, td{
+            border: 1px solid #000;
+            border-bottom-style: dashed;
+    
+}
+th, td{
+    padding: 10px;
+}
